@@ -58,8 +58,7 @@ Busco uma oportunidade como **Desenvolvedor Júnior** para aplicar meus conhecim
 ## 📫 Contato
 
 - 📧 Email: mauriciodill22@gmail.com  
-- 💼 LinkedIn: linkedin.com/in/mauricio-dill-de-lima-3976a31b0?utm_source=share_via&utm_content=profile&utm_medium=member_ios
-
+- 💼 LinkedIn: https://www.linkedin.com/in/mauricio-dill-de-lima-3976a31b0
 ---
 
 ⭐ Se quiser acompanhar minha evolução, fique à vontade para explorar meus repositórios!
