@@ -1,16 +1,65 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Mauricio Lima
 
-<!--
-**MauricioLim/MauricioLim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação (2º semestre)  
+💻 Focado em desenvolvimento backend com Java  
+🚀 Em constante evolução, buscando minha primeira oportunidade como Desenvolvedor Júnior  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+Atualmente estou me aprofundando em **Java** e **Spring**, desenvolvendo projetos práticos para consolidar meus conhecimentos em:
+
+- Programação orientada a objetos (POO)
+- APIs REST
+- Estrutura de sistemas backend
+- Boas práticas de desenvolvimento
+
+Também possuo experiência com:
+
+- Suporte a sistemas ERP  
+- Resolução de problemas técnicos  
+- Consultas em banco de dados SQL  
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+- ☕ Java  
+- 🌱 Spring Boot
+- 🗄️ SQL  
+- 🌐 HTML, CSS, JavaScript (básico)  
+- 🐧 Linux / VPS  
+
+---
+
+## 📦 Projeto em destaque
+
+### 📊 Sistema de Controle de Estoque
+
+Projeto em desenvolvimento com foco em backend utilizando **Spring Boot**.
+
+**Funcionalidades planejadas:**
+- Cadastro de produtos  
+- Controle de entrada e saída  
+- Atualização de estoque  
+- API REST para integração  
+
+👉 Em breve mais detalhes e deploy!
+
+---
+
+## 📈 Objetivo
+
+Busco uma oportunidade como **Desenvolvedor Júnior** para aplicar meus conhecimentos na prática, aprender com profissionais experientes e evoluir constantemente na área de desenvolvimento.
+
+---
+
+## 📫 Contato
+
+- 📧 Email: mauriciodill22@gmail.com  
+- 💼 LinkedIn: linkedin.com/in/mauricio-dill-de-lima-3976a31b0?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+
+---
+
+⭐ Se quiser acompanhar minha evolução, fique à vontade para explorar meus repositórios!
